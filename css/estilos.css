@@ -1,0 +1,142 @@
+:root {
+  --confianza: #004632;
+  --frescura: #0FA37A;
+  --naturalidad: #F3EBD8;
+  --energia: #F4B63D;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--naturalidad);
+  color: var(--confianza);
+  font-family: "Nunito", Arial, sans-serif;
+  line-height: 1.65;
+}
+h1, h2, h3 { font-family: "Nunito", Arial, sans-serif; font-weight: 900; line-height: 1.08; }
+h1 { font-size: clamp(2.8rem, 6.5vw, 5.8rem); letter-spacing: -.055em; }
+h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.035em; }
+h3 { font-size: 1.45rem; }
+p { color: var(--confianza); }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--frescura); }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--confianza);
+  box-shadow: 0 4px 15px rgba(0,70,50,.15);
+}
+.navbar { min-height: 82px; }
+.brand-logo { width: 142px; height: 64px; object-fit: contain; object-position: left center; }
+.navbar-toggler { border-color: var(--naturalidad); }
+.navbar-toggler-icon { filter: brightness(0) invert(1); }
+.nav-link { color: var(--naturalidad) !important; font-weight: 800; padding: .65rem .4rem !important; }
+.nav-link:hover, .nav-link.active { color: var(--energia) !important; }
+.btn { border-radius: 2rem; padding: .82rem 1.45rem; font-weight: 900; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-yellow { background: var(--energia); color: var(--confianza); border: 2px solid var(--energia); }
+.btn-yellow:hover { background: var(--naturalidad); border-color: var(--naturalidad); color: var(--confianza); }
+.btn-outline-cream { color: var(--naturalidad); border: 2px solid var(--naturalidad); }
+.btn-outline-cream:hover { background: var(--naturalidad); color: var(--confianza); }
+.hero { background: var(--confianza); color: var(--naturalidad); padding: 4.5rem 0 5rem; overflow: hidden; }
+.hero h1 { color: var(--naturalidad); }
+.hero h1 span, .page-hero h1 span { color: var(--energia); }
+.eyebrow { color: var(--frescura); font-size: .76rem; font-weight: 900; letter-spacing: .13em; margin-bottom: .8rem; }
+.hero .eyebrow { color: var(--energia); }
+.hero-lead { color: var(--naturalidad); font-size: 1.12rem; max-width: 540px; margin-top: 1.4rem; }
+.hand-note { font-family: "Patrick Hand", cursive; font-size: 1.65rem; color: var(--energia); margin: .8rem 0 0; }
+.hero-visual { position: relative; min-height: 430px; display: grid; place-items: center; }
+.hero-visual > img { width: 100%; max-width: 570px; position: relative; z-index: 1; }
+.sticker { position: absolute; z-index: 2; display: grid; place-items: center; text-align: center; border-radius: 50%; width: 105px; height: 105px; font-weight: 900; line-height: 1.1; transform: rotate(9deg); }
+.sticker-one { top: 22px; right: 4%; background: var(--energia); color: var(--confianza); }
+.sticker-two { bottom: 18px; left: 5%; background: var(--frescura); color: var(--naturalidad); font-family: "Patrick Hand", cursive; font-size: 1.7rem; }
+.intro-strip { background: var(--energia); padding: 3.4rem 1rem; text-align: center; }
+.intro-strip .hand-note { color: var(--confianza); }
+.intro-strip h2 { margin: .2rem auto .8rem; }
+.intro-strip p:last-child { max-width: 700px; margin: auto; }
+.section-space { padding-top: 5rem; padding-bottom: 5rem; }
+.section-title { max-width: 700px; margin-bottom: 1.7rem; }
+.section-title h2 { margin-bottom: .4rem; }
+.category-card { height: 100%; background: var(--frescura); overflow: hidden; border-radius: 1.2rem; transition: transform .2s; }
+.category-card:hover { transform: translateY(-5px); }
+.category-card img { width: 100%; height: 230px; object-fit: cover; display: block; }
+.category-card div { padding: 1.2rem 1.4rem 1.5rem; }
+.category-card h3 { color: var(--naturalidad); font-size: 1.8rem; margin: 0; }
+.category-card .hand-note { color: var(--confianza); margin: 0; font-size: 1.35rem; }
+.category-card a { display: inline-block; margin-top: .5rem; color: var(--naturalidad); font-weight: 900; }
+.category-card a:hover { color: var(--energia); }
+.eco-band { background: var(--frescura); padding: 3.8rem 0; }
+.eco-band h2, .eco-band p { color: var(--naturalidad); }
+.eco-band .eyebrow { color: var(--energia); }
+.page-hero { background: var(--energia); padding: 4.2rem 3rem; border-radius: 1.5rem; margin-bottom: 3.5rem; }
+.page-hero .eyebrow { color: var(--confianza); }
+.page-hero h1 { max-width: 850px; color: var(--confianza); }
+.page-lead { max-width: 720px; font-size: 1.15rem; margin: 1.2rem 0 0; }
+.about-image { width: 100%; max-height: 420px; object-fit: contain; background: var(--frescura); border-radius: 1.4rem; padding: 1rem; }
+.values-section { background: var(--frescura); }
+.values-section .eyebrow { color: var(--energia); }
+.values-section h2 { color: var(--naturalidad); }
+.value-card { height: 100%; padding: 2rem; background: var(--naturalidad); border-radius: 1rem; }
+.value-card span { color: var(--frescura); font-weight: 900; }
+.value-card h3 { margin-top: 1rem; }
+.brand-list { padding-left: 1.25rem; }
+.brand-list li { padding: .35rem 0; }
+.brand-list li::marker { color: var(--frescura); }
+.menu-page { padding-top: 4rem; }
+.menu-intro { margin-bottom: 3rem; }
+.price-note { font-family: "Patrick Hand", cursive; font-size: 1.25rem; margin-top: 1rem; }
+.menu-section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 2rem 0 1.3rem; border-bottom: 3px solid var(--frescura); }
+.menu-section-heading h2 { margin: 0 0 .8rem; }
+.menu-section-heading .hand-note { color: var(--frescura); }
+.menu-card { height: 100%; overflow: hidden; background: var(--frescura); border-radius: 1.1rem; transition: transform .2s; }
+.menu-card:hover { transform: translateY(-5px); }
+.menu-card img { display: block; width: 100%; height: 220px; object-fit: cover; background: var(--naturalidad); }
+.menu-card-body { padding: 1.25rem 1.4rem 1.4rem; }
+.menu-card h3 { color: var(--naturalidad); }
+.menu-card p { min-height: 52px; color: var(--naturalidad); margin-bottom: .7rem; }
+.menu-price { display: inline-block; background: var(--energia); color: var(--confianza); padding: .35rem .9rem; border-radius: 2rem; font-weight: 900; }
+.menu-cta { background: var(--confianza); color: var(--naturalidad); border-radius: 1.3rem; text-align: center; padding: 3rem 1rem; margin-top: 4rem; }
+.menu-cta h2 { color: var(--naturalidad); margin: .3rem 0 1.5rem; }
+.contact-columns { align-items: stretch; }
+.contact-card, .location-card { background: var(--frescura); border-radius: 1.3rem; padding: 2.2rem; }
+.contact-card h2, .location-card h2 { color: var(--naturalidad); }
+.contact-card .eyebrow, .location-card .eyebrow { color: var(--energia); }
+.contact-card address { color: var(--naturalidad); font-style: normal; line-height: 2; }
+.contact-card address a { color: var(--energia); text-decoration: underline; text-underline-offset: 3px; }
+.contact-card .hand-note, .location-card .hand-note { color: var(--energia); }
+.social-row { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+.social-row a { color: var(--naturalidad); font-weight: 900; }
+.social-row a:hover { color: var(--energia); }
+.location-card img { width: 100%; max-height: 210px; object-fit: contain; margin-bottom: 1.2rem; }
+.location-card p { color: var(--naturalidad); }
+.hours-panel { background: var(--energia); border-radius: 1.2rem; padding: 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.hours-panel h2 { margin: 0; }
+.hours-panel ul { list-style: none; margin: 0; padding: 0; min-width: 45%; }
+.hours-panel li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--confianza); }
+.site-footer { background: var(--confianza); color: var(--naturalidad); padding: 2.5rem 0 1.3rem; text-align: center; }
+.footer-content { display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+.footer-logo { width: 145px; height: 72px; object-fit: contain; }
+.footer-tagline { color: var(--energia); font-family: "Patrick Hand", cursive; font-size: 1.6rem; margin: 0; }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin: .5rem 0; }
+.footer-links a { color: var(--naturalidad); font-weight: 800; }
+.footer-links a:hover { color: var(--energia); }
+.copyright { color: var(--naturalidad); opacity: .85; font-size: .85rem; margin: .5rem 0 0; }
+@media (max-width: 767.98px) {
+  .hero { padding: 3.2rem 0; }
+  .hero-visual { min-height: 300px; }
+  .sticker { width: 78px; height: 78px; font-size: .8rem; }
+  .page-hero { padding: 2.5rem 1.4rem; }
+  .section-space { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+  .hours-panel { display: block; }
+  .hours-panel ul { margin-top: 1.2rem; }
+  .hours-panel li { flex-direction: column; gap: 0; }
+  .menu-section-heading { align-items: flex-start; flex-direction: column; gap: 0; }
+}
+
+
+#menu .nav-link { transition: color .2s ease; }
+.value-card:nth-child(2) { background: var(--energia); }
+.footer-links a:first-child { text-decoration: underline; text-underline-offset: 4px; }
+.eco-tip { background: var(--energia); border-radius: 1rem; padding: 1.5rem 2rem; margin-bottom: 4rem; }
+.eco-tip p { margin: 0; }
